@@ -1,0 +1,24 @@
+Imports System.Windows.Forms
+Dim form As New Form()
+form.Text = "Olá Mundo"
+form.Width = 300
+form.Height = 150
+form.StartPosition = FormStartPosition.CenterScreen
+ 
+Dim Ibl As New Label()
+Ibl.Text = "Olá, Mundo!"
+Ibl.Top = 30
+Ibl.Left = 100
+form.Controls.Add(Ibl)
+ 
+Dim btn As New Button()
+btn.Text = "Fechar"
+btn.Top = 70
+btn.Left = 100
+ 
+AddHandler btn.Click, Sub(sender As Object, e As EventArgs)
+  form.Close()
+  End Sub
+
+  form.Controls.Add(btn)
+  form.ShowDialog()
